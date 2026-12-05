@@ -32,7 +32,7 @@ cf                      IN  A     172.67.75.83
 cometdb                 IN  A     192.168.1.33
 finnmac                 IN  A     192.168.1.15
 freebsd15               IN  A     192.168.1.106
-fuzzy			IN  A	  192.168.1.124
+fuzzy			IN  A	  100.69.0.54
 gnome                   IN  A     192.168.1.233
 graylog                 IN  A     192.168.1.151
 hb                      IN  A     192.168.1.86
