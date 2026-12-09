@@ -121,3 +121,4 @@ _kerberos._udp          IN  SRV   0 100 88  ipa9.starnix.net.
 _kerberos-master._udp   IN  SRV   0 100 88  ipa9.starnix.net.
 _kpasswd._udp           IN  SRV   0 100 464 ipa9.starnix.net.
 _ntp._udp               IN  SRV   0 100 123 ipa9.starnix.net.
+_knot-apply-test        IN  TXT   "diff-apply check 2026-12-08"
