@@ -1,11 +1,11 @@
 $ORIGIN starnix.net.
 $TTL 86400
 @                       IN  SOA   ns1.starnix.net. admin.starnix.net. (
-                                  2026120801 ; serial
+                                  2026120802 ; serial
                                   3600       ; refresh
                                   900        ; retry
                                   1209600    ; expire
-                                  3600       ; minimum
+                                  300        ; minimum
                                   )
 ; NS records
 @                       IN  NS    ns1.starnix.net.
