@@ -1,7 +1,7 @@
 $ORIGIN starnix.net.
 $TTL 86400
 @                       IN  SOA   ns1.starnix.net. admin.starnix.net. (
-                                  2026102301 ; serial
+                                  2026120801 ; serial
                                   3600       ; refresh
                                   900        ; retry
                                   1209600    ; expire
@@ -88,6 +88,7 @@ kronos                  IN  CNAME mimir
 nova                    IN  CNAME cf
 ouija                   IN  CNAME cf
 ipam                    IN  CNAME bork
+hermes                  IN  CNAME bork
 log			IN  CNAME cf
 ntop			IN  CNAME huginn
 password                IN  CNAME cf
