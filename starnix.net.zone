@@ -1,7 +1,7 @@
 $ORIGIN starnix.net.
 $TTL 86400
 @                       IN  SOA   ns1.starnix.net. admin.starnix.net. (
-                                  2026120802 ; serial
+                                  2026121001 ; serial
                                   3600       ; refresh
                                   900        ; retry
                                   1209600    ; expire
@@ -35,6 +35,7 @@ freebsd15               IN  A     192.168.1.106
 fuzzy			IN  A	  100.69.0.54
 gnome                   IN  A     192.168.1.233
 graylog                 IN  A     192.168.1.151
+jason-borg              IN  A     192.168.1.152
 hb                      IN  A     192.168.1.86
 heimdal                 IN  A     192.168.1.1
 huginn			IN  A	  192.168.1.182
